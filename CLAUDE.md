@@ -26,7 +26,7 @@ Detalhes: `docs/niead/ARQUITETURA.md`. Ordem de trabalho: `docs/niead/ROADMAP.md
 ## Compatibilidade
 
 - **Moodle 5.0 a 5.3** (`requires = 2025041400`, `supported = [500, 503]`). Produção do NIEAD: 5.2.
-- PHP 8.2+ (Moodle 5.3 exige 8.3+). Pode usar sintaxe moderna (readonly, enums, `match`, `fn`).
+- PHP 8.2+ (Moodle 5.2 e 5.3 exigem 8.3+). Pode usar sintaxe moderna (readonly, enums, `match`, `fn`).
 - Bootstrap 5 (`data-bs-*`). Moodle 5.1+ usa `public/`: para arquivos do plugin use `__DIR__` ou
   `$CFG->dirroot . '/mod/googlemeet'` (o core resolve), nunca caminhos montados à mão para `public/`.
 - Ao sair o Moodle 6.0, revisar `supported` e a matriz do CI.
