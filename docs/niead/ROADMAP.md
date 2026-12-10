@@ -19,7 +19,7 @@ Cada item cabe numa sessão do Claude Code. Marque `[x]` ao concluir.
 - [ ] Instalar em homologação (Moodle 5.2), conectar a conta do sistema
 - [ ] Rodar o spike e registrar em `docs/niead/SPIKE.md`
 - [ ] Ajustar plano A/B e regra de COHOST externo conforme o spike
-- [ ] Rodar PHPUnit/Behat do fork no CI e corrigir o que a camada NIEAD quebrar
+- [x] Rodar PHPUnit/Behat do fork no CI e corrigir o que a camada NIEAD quebrar
 
 ## Fase 2 — Formulário e edição
 
