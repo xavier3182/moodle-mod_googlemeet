@@ -98,7 +98,8 @@ if ($ADMIN->fulltree) {
             $ids = [];
             foreach ($archetypes as $archetype) {
                 foreach (get_archetype_roles($archetype) as $role) {
-                    $ids[$role->id] = 1;
+                    // Multiselect defaults are a list of selected keys, not a key => 1 map.
+                    $ids[] = (int) $role->id;
                 }
             }
             return $ids;

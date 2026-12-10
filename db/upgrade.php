@@ -331,7 +331,9 @@ function xmldb_googlemeet_upgrade($oldversion) {
         // without a Google login (the only path that sets originalname) failed the insert
         // on strict DBs. Give it an empty-string default so inserts always succeed.
         $table = new xmldb_table('googlemeet');
-        $field = new xmldb_field('originalname', XMLDB_TYPE_CHAR, '255', null, XMLDB_NOTNULL, null, '', 'name');
+        // NIEAD: XMLDB rejects '' as the default of a CHAR NOT NULL column (debugging message,
+        // fails moodle-plugin-ci). googlemeet_add_instance() always fills originalname instead.
+        $field = new xmldb_field('originalname', XMLDB_TYPE_CHAR, '255', null, XMLDB_NOTNULL, null, null, 'name');
         if ($dbman->field_exists($table, $field)) {
             $dbman->change_field_default($table, $field);
         }
